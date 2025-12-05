@@ -1,0 +1,6 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Most Frequent Value,Notes
+sales_team_id,Number,100%,0%,Low (2–4),Team 1,Unique
+sales_team,Text,100%,0%,Low,Team A/B,Standardize
+manager,Text,100%,0%,Low,"Alex, Maria",Verified hierarchy
+,,,,,,
+,,,,,,

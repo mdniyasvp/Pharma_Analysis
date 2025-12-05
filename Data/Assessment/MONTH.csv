@@ -1,0 +1,6 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Notes,
+month_id,Number,100%,0%,12,FK to fact,
+month,Text,100%,0%,12,Use for ordering & formatting,
+,,,,,,
+,,,,,,
+,,,,,,

@@ -1,0 +1,12 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Most Frequent Value,Notes
+product_id,Number,100%,0%,Medium,Product 3,Foreign key
+customer_id,Number,100%,0%,Medium,Customer 15,Foreign Key
+distributor_id,Number,100%,0%,Medium,Gerlach,Foreign Key
+salesrep_id,Number,100%,0%,Medium,Rep 7,Foreign Key
+city_id,Number,100%,0%,Medium,Berlin,Foreign Key
+subchannel_id,Number,100%,0%,Medium,Online,Foreign Key
+price,Decimal,~100%,~0%,Medium,Avg ~high,Check for outliers
+quantity,Number,100%,0%,High,1–10,Useful for DAX
+sales,Decimal,100%,0%,High,Price×Q,Derived column
+month_id,Number,100%,0%,12,Calendar link,
+year,Number,100%,0%,3–4,2017–2020,Check year consistency

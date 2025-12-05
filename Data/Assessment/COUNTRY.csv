@@ -1,0 +1,6 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Most Frequent Value,Notes
+country_id,Whole Number,100%,0%,2,1 (Germany) more common,Primary key
+country,Text,100%,0%,2,Germany,Standardize names
+,,,,,,
+,,,,,,
+,,,,,,

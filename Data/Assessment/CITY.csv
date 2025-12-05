@@ -1,0 +1,6 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Most Frequent Value,Notes / Cleaning Needed
+city,Text,100%,0%,Medium,Berlin / Warsaw,"Check spacing, standardize naming"
+city_id,Whole Number,100%,0%,Medium,—,Must match fact table
+country_id,Whole Number,100%,0%,2,"Germany, Poland",Verify relationships
+latitude,Decimal,~98%,~2%,Medium,—,Missing values ? optional for map
+longitude,Decimal,~98%,~2%,Medium,—,Validate coordinates
